@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.15](https://github.com/watanabe-1/github-actions-common/compare/v1.2.14...v1.2.15) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency zizmorcore/zizmor to v1.33.1 ([#56](https://github.com/watanabe-1/github-actions-common/issues/56)) ([df67b90](https://github.com/watanabe-1/github-actions-common/commit/df67b90426aa524b7dc93e47f9038980fc8d3abe))
+
 ## [1.2.14](https://github.com/watanabe-1/github-actions-common/compare/v1.2.13...v1.2.14) (2026-11-29)
 
 
