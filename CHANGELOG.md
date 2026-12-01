@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.16](https://github.com/watanabe-1/github-actions-common/compare/v1.2.15...v1.2.16) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** Bump the github-actions group with 3 updates ([#58](https://github.com/watanabe-1/github-actions-common/issues/58)) ([10caea0](https://github.com/watanabe-1/github-actions-common/commit/10caea0aa1e65132dc75c102036b5ad176180ee9))
+* **deps:** update dependency aquaproj/aqua-registry to v4.592.0 ([#59](https://github.com/watanabe-1/github-actions-common/issues/59)) ([516e5a1](https://github.com/watanabe-1/github-actions-common/commit/516e5a145c66bd061fed5bb07de2bcc14f00e920))
+
 ## [1.2.15](https://github.com/watanabe-1/github-actions-common/compare/v1.2.14...v1.2.15) (2026-11-30)
 
 
