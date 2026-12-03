@@ -181,6 +181,8 @@ jobs:
 Use the same thin-caller pattern for `pr-labeler.yml`, `renovate-auto-approve.yml`, and `dependabot-auto-merge.yml`.
 For `pull_request_target` callers, keep the trigger and dangerous-trigger rationale comment in the caller repository.
 
+Affected public repositories must also explicitly allow `pull_request_target` in an Actions event policy scoped to the exact caller workflow path. This repository's policy does not configure consumer repositories, and committing documentation does not apply GitHub settings. See [Actions administration](.github/ACTIONS.md) for manual setup, the API request body, verification, recovery, and revocation. Callers using `pull_request` do not need this exception.
+
 `autofix.yml` executes `fix-command` as shell. Keep it as a reviewed literal in the caller workflow, and do not build it from issue, PR, branch, label, or other event data. Pass an empty string to skip the fix command.
 
 ## Renovate Preset
