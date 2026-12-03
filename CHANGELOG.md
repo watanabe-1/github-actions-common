@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.18](https://github.com/watanabe-1/github-actions-common/compare/v1.2.17...v1.2.18) (2026-12-03)
+
+
+### Bug Fixes
+
+* **dependabot:** Handle ready pull requests ([#63](https://github.com/watanabe-1/github-actions-common/issues/63)) ([3edb780](https://github.com/watanabe-1/github-actions-common/commit/3edb780b8795fcc08e57a4befb4e98e12c9f9753))
+
 ## [1.2.17](https://github.com/watanabe-1/github-actions-common/compare/v1.2.16...v1.2.17) (2026-12-03)
 
 
