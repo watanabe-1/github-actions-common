@@ -53,13 +53,6 @@ jobs:
 
             core.info(`Dependabot update type: ${updateType}`);
 
-            await github.rest.pulls.createReview({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              pull_number: pr.number,
-              event: "APPROVE",
-            });
-
             const query = `
               query($owner: String!, $repo: String!, $number: Int!) {
                 repository(owner: $owner, name: $repo) {
@@ -68,6 +61,9 @@ jobs:
                   rebaseMergeAllowed
                   pullRequest(number: $number) {
                     id
+                    state
+                    headRefOid
+                    mergeStateStatus
                     autoMergeRequest {
                       enabledAt
                       mergeMethod
@@ -84,6 +80,23 @@ jobs:
             });
 
             const pullRequest = result.repository.pullRequest;
+            if (pullRequest.state !== "OPEN") {
+              core.info(`PR is already ${pullRequest.state}; no approval or merge is needed.`);
+              return;
+            }
+            if (pullRequest.headRefOid !== pr.head.sha) {
+              core.setFailed("PR head changed since this workflow was triggered.");
+              return;
+            }
+
+            await github.rest.pulls.createReview({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: pr.number,
+              commit_id: pr.head.sha,
+              event: "APPROVE",
+            });
+
             if (pullRequest.autoMergeRequest) {
               core.info(
                 `Auto-merge is already enabled with ${pullRequest.autoMergeRequest.mergeMethod}.`,
@@ -124,10 +137,49 @@ jobs:
               }
             `;
 
-            await github.graphql(mutation, {
-              pullRequestId: pullRequest.id,
-              mergeMethod,
-              expectedHeadOid: pr.head.sha,
-            });
+            try {
+              await github.graphql(mutation, {
+                pullRequestId: pullRequest.id,
+                mergeMethod,
+                expectedHeadOid: pr.head.sha,
+              });
+            } catch (error) {
+              const readyStatusError = error.errors?.some(({ type, message }) =>
+                type === "UNPROCESSABLE" &&
+                /Pull request is in (clean|unstable) status/.test(message),
+              );
+              if (!readyStatusError) throw error;
+
+              const latest = await github.graphql(query, {
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                number: pr.number,
+              });
+              const current = latest.repository.pullRequest;
+              if (current.state === "MERGED") {
+                core.info("PR was already merged.");
+                return;
+              }
+              if (
+                current.state !== "OPEN" || current.headRefOid !== pr.head.sha ||
+                !["CLEAN", "UNSTABLE"].includes(current.mergeStateStatus)
+              ) throw error;
+
+              // GitHub rejects auto-merge enrollment once a PR is ready. The
+              // normal merge API still enforces branch rules and the exact head.
+              const merged = await github.rest.pulls.merge({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                pull_number: pr.number,
+                sha: pr.head.sha,
+                merge_method: mergeMethod.toLowerCase(),
+              });
+              if (!merged.data.merged) {
+                core.setFailed(merged.data.message);
+                return;
+              }
+              core.info(`Merged ready PR with ${mergeMethod}.`);
+              return;
+            }
 
             core.info(`Enabled auto-merge with ${mergeMethod}.`);
