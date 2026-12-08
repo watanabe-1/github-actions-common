@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.21](https://github.com/watanabe-1/github-actions-common/compare/v1.2.20...v1.2.21) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nodejs/node to v26.14.0 ([#70](https://github.com/watanabe-1/github-actions-common/issues/70)) ([cd4b0f0](https://github.com/watanabe-1/github-actions-common/commit/cd4b0f08e3aa4e7efd93a5bec748badddca225e7))
+
 ## [1.2.20](https://github.com/watanabe-1/github-actions-common/compare/v1.2.19...v1.2.20) (2026-12-05)
 
 
