@@ -30,7 +30,7 @@ workflows:
     '.github/workflows/renovate.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
-        - 'renovatebot/github-action@v46.3.15'
+        - 'renovatebot/github-action@v48.0.1'
     '.github/workflows/repo-auto-approve.yml': []
     '.github/workflows/repo-autofix.yml': []
     '.github/workflows/repo-dependabot-auto-merge.yml': []
@@ -107,9 +107,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'renovatebot/github-action@v46.3.15':
-        ref: 'v46.3.15'
-        commit: 'sha1-ebcbb513d07ead4d9c0c2139064301db05e84a3e'
+    'renovatebot/github-action@v48.0.1':
+        ref: 'v48.0.1'
+        commit: 'sha1-6ade2f452bcca36cb9f578a9ca21cb1f16894fa5'
         owner_id: 38656520
         repo_id: 252754603
     'zizmorcore/zizmor-action@v0.9.2':
