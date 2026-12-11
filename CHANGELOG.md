@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.23](https://github.com/watanabe-1/github-actions-common/compare/v1.2.22...v1.2.23) (2026-12-11)
+
+
+### Bug Fixes
+
+* manage jq with aqua ([#74](https://github.com/watanabe-1/github-actions-common/issues/74)) ([092ee1a](https://github.com/watanabe-1/github-actions-common/commit/092ee1a6bd0611ff1a037b4ebeb3a583a3c3a6b5))
+
 ## [1.2.22](https://github.com/watanabe-1/github-actions-common/compare/v1.2.21...v1.2.22) (2026-12-11)
 
 
