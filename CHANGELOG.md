@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.24](https://github.com/watanabe-1/github-actions-common/compare/v1.2.23...v1.2.24) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency cli/cli to v2.106.1 ([#76](https://github.com/watanabe-1/github-actions-common/issues/76)) ([58b9d2f](https://github.com/watanabe-1/github-actions-common/commit/58b9d2f0ecb5ea904d69c66e133a0b1c24f445c5))
+
 ## [1.2.23](https://github.com/watanabe-1/github-actions-common/compare/v1.2.22...v1.2.23) (2026-12-11)
 
 
