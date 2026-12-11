@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.22](https://github.com/watanabe-1/github-actions-common/compare/v1.2.21...v1.2.22) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** Bump renovatebot/github-action ([#72](https://github.com/watanabe-1/github-actions-common/issues/72)) ([81c6252](https://github.com/watanabe-1/github-actions-common/commit/81c6252da87bbfff771aea4cd9d806e738d34a45))
+
 ## [1.2.21](https://github.com/watanabe-1/github-actions-common/compare/v1.2.20...v1.2.21) (2026-12-08)
 
 
