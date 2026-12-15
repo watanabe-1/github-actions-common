@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.25](https://github.com/watanabe-1/github-actions-common/compare/v1.2.24...v1.2.25) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** Bump renovatebot/github-action ([#78](https://github.com/watanabe-1/github-actions-common/issues/78)) ([8cd8476](https://github.com/watanabe-1/github-actions-common/commit/8cd847616a6afeebd672ff064634fd2cdcc43e94))
+* **deps:** update dependency aquaproj/aqua-registry to v4.598.0 ([#79](https://github.com/watanabe-1/github-actions-common/issues/79)) ([18ed37e](https://github.com/watanabe-1/github-actions-common/commit/18ed37ec92e433180c7139f2b0e01a4e76656a13))
+
 ## [1.2.24](https://github.com/watanabe-1/github-actions-common/compare/v1.2.23...v1.2.24) (2026-12-11)
 
 
