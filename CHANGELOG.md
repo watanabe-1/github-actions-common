@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.27](https://github.com/watanabe-1/github-actions-common/compare/v1.2.26...v1.2.27) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#83](https://github.com/watanabe-1/github-actions-common/issues/83)) ([ae5c4d0](https://github.com/watanabe-1/github-actions-common/commit/ae5c4d0fcdc1735314ca8d66c26173701cfacd57))
+
 ## [1.2.26](https://github.com/watanabe-1/github-actions-common/compare/v1.2.25...v1.2.26) (2026-12-16)
 
 
