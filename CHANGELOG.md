@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.28](https://github.com/watanabe-1/github-actions-common/compare/v1.2.27...v1.2.28) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency aquaproj/aqua-renovate-config to v2.16.0 ([#85](https://github.com/watanabe-1/github-actions-common/issues/85)) ([a4eaf05](https://github.com/watanabe-1/github-actions-common/commit/a4eaf05668335e14dc60204644dc3783d3cebd4d))
+
 ## [1.2.27](https://github.com/watanabe-1/github-actions-common/compare/v1.2.26...v1.2.27) (2026-12-18)
 
 
