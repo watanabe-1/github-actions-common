@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.31](https://github.com/watanabe-1/github-actions-common/compare/v1.2.30...v1.2.31) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency aquaproj/aqua-registry to v4.605.0 ([#91](https://github.com/watanabe-1/github-actions-common/issues/91)) ([0706c2a](https://github.com/watanabe-1/github-actions-common/commit/0706c2a110ef42a2b8c6a72449858869249bc5b7))
+
 ## [1.2.30](https://github.com/watanabe-1/github-actions-common/compare/v1.2.29...v1.2.30) (2026-12-21)
 
 
