@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.32](https://github.com/watanabe-1/github-actions-common/compare/v1.2.31...v1.2.32) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** Bump the github-actions group with 2 updates ([#93](https://github.com/watanabe-1/github-actions-common/issues/93)) ([d20358a](https://github.com/watanabe-1/github-actions-common/commit/d20358a2578e56bf3be4cf083cf936ae0e619250))
+* **deps:** update all non-major dependencies ([#94](https://github.com/watanabe-1/github-actions-common/issues/94)) ([dc5f80e](https://github.com/watanabe-1/github-actions-common/commit/dc5f80e4f760b6347ef4672bb56236c6450b34bd))
+
 ## [1.2.31](https://github.com/watanabe-1/github-actions-common/compare/v1.2.30...v1.2.31) (2026-12-22)
 
 
